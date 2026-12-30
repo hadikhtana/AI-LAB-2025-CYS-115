@@ -1,0 +1,142 @@
+
+===== TIC-TAC-TOE AI =====
+1) Play in the terminal
+2) Play with the GUI
+3) Run test cases
+4) Exit
+Choose 1-4: ============================================================
+TEST 1: Empty board at the start
+============================================================
+ 1 | 2 | 3 
+---+---+---
+ 4 | 5 | 6 
+---+---+---
+ 7 | 8 | 9 
+Expected : all 9 cells empty, 9 legal moves
+Actual   : 9 empty cells, legal moves = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+Result   : PASS
+
+============================================================
+TEST 2: Player selects an occupied cell
+============================================================
+ X | 2 | 3 
+---+---+---
+ 4 | O | 6 
+---+---+---
+ 7 | 8 | 9 
+Human tries cell 1 (already has X)...
+Game says: Illegal move: cell 1 is not available
+Expected : move rejected, board unchanged
+Actual   : rejected=True, ValueError raised=True
+Result   : PASS
+
+============================================================
+TEST 3: A player completes three in a row (win detection)
+============================================================
+ X | X | X 
+---+---+---
+ O | O | 6 
+---+---+---
+ 7 | 8 | 9 
+Expected : X wins and game is over (no more moves)
+Actual   : winner=X, game_over=True
+Result   : PASS
+
+column test:
+ O | X | 3 
+---+---+---
+ O | X | 6 
+---+---+---
+ O | 8 | 9 
+Expected : winner detected
+Actual   : winner=O
+Result   : PASS
+
+diagonal test:
+ O | X | 3 
+---+---+---
+ X | O | 6 
+---+---+---
+ 7 | X | O 
+Expected : winner detected
+Actual   : winner=O
+Result   : PASS
+
+============================================================
+TEST 4: All cells filled without a winner (draw)
+============================================================
+ X | O | X 
+---+---+---
+ X | O | O 
+---+---+---
+ O | X | X 
+Expected : draw announced (full board, no winner)
+Actual   : winner=None, is_draw=True
+Result   : PASS
+
+============================================================
+TEST 5: AI has an immediate winning move
+============================================================
+ O | O | 3 
+---+---+---
+ X | X | 6 
+---+---+---
+ X | 8 | 9 
+AI is O. It can complete the top row at cell 3.
+AI chooses cell 3
+Expected : AI plays cell 3 and wins
+Actual   : AI played cell 3, winner after move = O
+Result   : PASS
+
+============================================================
+TEST 6: Opponent has an immediate winning threat (AI must block)
+============================================================
+ X | X | 3 
+---+---+---
+ O | 5 | 6 
+---+---+---
+ 7 | 8 | 9 
+Human X threatens to win at cell 3. AI is O.
+AI chooses cell 3
+Expected : AI blocks at cell 3
+Actual   : AI played cell 3
+Result   : PASS
+
+============================================================
+TEST 7: EXTRA: AI takes its own win instead of blocking
+============================================================
+ X | X | 3 
+---+---+---
+ O | O | 6 
+---+---+---
+ 7 | 8 | 9 
+AI is X (to move). Chooses cell 3
+Expected : AI plays cell 3 (its own win)
+Actual   : cell 3
+Result   : PASS
+
+============================================================
+TEST 8: EXTRA: Exhaustive proof the AI never loses (all possible human play)
+============================================================
+AI plays O: 569 complete games checked, AI losses = 0
+AI plays X: 73 complete games checked, AI losses = 0
+Result   : PASS
+
+============================================================
+TEST 9: EXTRA: Plain Minimax vs Minimax + Alpha-Beta (empty board, AI = X)
+============================================================
+Plain Minimax          nodes visited =  549945   time = 0.754 s   chosen cell = 1
+Alpha-Beta             nodes visited =   34202   time = 0.049 s   chosen cell = 1
+Both methods choose the same move: True
+Result   : PASS
+
+============================================================
+SUMMARY: 12 / 12 checks passed
+============================================================
+
+===== TIC-TAC-TOE AI =====
+1) Play in the terminal
+2) Play with the GUI
+3) Run test cases
+4) Exit
+Choose 1-4: Goodbye!

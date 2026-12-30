@@ -1,0 +1,72 @@
+=== Tic-Tac-Toe : You vs Minimax AI ===
+Choose your mark (X moves first) [X/O]: You are X, AI is O.
+
+ 1 | 2 | 3 
+---+---+---
+ 4 | 5 | 6 
+---+---+---
+ 7 | 8 | 9 
+
+Your move (1-9):  1 | 2 | 3 
+---+---+---
+ 4 | X | 6 
+---+---+---
+ 7 | 8 | 9 
+
+AI plays cell 1
+ O | 2 | 3 
+---+---+---
+ 4 | X | 6 
+---+---+---
+ 7 | 8 | 9 
+
+Your move (1-9):   That cell is already taken. Choose an empty cell.
+Your move (1-9):   That cell is already taken. Choose an empty cell.
+Your move (1-9):  O | 2 | 3 
+---+---+---
+ 4 | X | 6 
+---+---+---
+ 7 | 8 | X 
+
+AI plays cell 3
+ O | 2 | O 
+---+---+---
+ 4 | X | 6 
+---+---+---
+ 7 | 8 | X 
+
+Your move (1-9):  O | X | O 
+---+---+---
+ 4 | X | 6 
+---+---+---
+ 7 | 8 | X 
+
+AI plays cell 8
+ O | X | O 
+---+---+---
+ 4 | X | 6 
+---+---+---
+ 7 | O | X 
+
+Your move (1-9):  O | X | O 
+---+---+---
+ 4 | X | X 
+---+---+---
+ 7 | O | X 
+
+AI plays cell 4
+ O | X | O 
+---+---+---
+ O | X | X 
+---+---+---
+ 7 | O | X 
+
+Your move (1-9):  O | X | O 
+---+---+---
+ O | X | X 
+---+---+---
+ X | O | X 
+
+It's a draw!
+
+Play again? [y/n]: 
